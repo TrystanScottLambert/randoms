@@ -4,6 +4,7 @@ version = "0.3.0"
 edition = "2024"
 description = "Generating randoms catalogue for redshift surveys."
 license = "MIT"
+repository = "https://github.com/TrystanScottLambert/randoms"
 
 [lib]
 name = "randoms"
